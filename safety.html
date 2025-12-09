@@ -1,0 +1,176 @@
+<!DOCTYPE html>
+<html lang="en">
+
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Safety | Green Gems Hybrid</title>
+    <link rel="stylesheet" href="styles/main.css">
+</head>
+
+<body>
+    <a href="#main-content" class="skip-link">Skip to content</a>
+
+    <header>
+        <h1><a href="index.html">🌿 Green Gems</a></h1>
+        <nav>
+            <ul>
+                <li><a href="index.html">Home</a></li>
+                <li><a href="finder.html">Finder</a></li>
+                <li><a href="directions.html">Directions</a></li>
+                <li><a href="scenic.html">Scenic</a></li>
+                <li><a href="safety.html">Safety</a></li>
+                <li><a href="credits.html">Credits</a></li>
+            </ul>
+        </nav>
+    </header>
+
+    <main id="main-content">
+        <h1>Safety & Etiquette</h1>
+        <p>Keep yourself and nature safe.</p>
+
+        <div class="section safety-container">
+            <div class="safety-text">
+                <h2>Safety Preparation</h2>
+                <ul>
+                    <li>Check weather before you go; avoid storms and lightning.</li>
+                    <li>Pack water (at least 500ml per person), sun protection, insect repellent.</li>
+                    <li>Wear covered shoes; stay on designated trails.</li>
+                    <li>Respect wildlife; do not feed animals.</li>
+                    <li>Know your route; use official park pages and maps.</li>
+                </ul>
+                <div style="padding-top: 12%;">
+                    <p>Make sure to be aware of your surroundings when walking on a nature trail! If you want to test
+                        your safety knowledge, scroll down to take a safety quiz!</p>
+                </div>
+
+            </div>
+            <div class="safety-image">
+                <img src="https://wanderthemap.com/wp-content/uploads/2021/01/Tree_Top_Hike_Singapore_04.jpg"
+                    alt="Safety preparation and nature trail guidelines">
+            </div>
+        </div>
+
+        <!-- Safety Quiz Section -->
+        <section class="section quiz-section">
+            <h2>Test Your Safety Knowledge</h2>
+            <p>Answer the following questions to test your understanding of trail safety!</p>
+
+            <form id="quizForm" class="quiz-form">
+                <!-- Question 1 -->
+                <div class="quiz-question">
+                    <p class="question-text"><strong>Q1: Should you check the weather before going on a trail?</strong>
+                    </p>
+                    <div class="quiz-options">
+                        <label class="quiz-option">
+                            <input type="radio" name="q1" value="yes" required>
+                            <span>Yes</span>
+                        </label>
+                        <label class="quiz-option">
+                            <input type="radio" name="q1" value="no">
+                            <span>No</span>
+                        </label>
+                    </div>
+                </div>
+
+                <!-- Question 2 -->
+                <div class="quiz-question">
+                    <p class="question-text"><strong>Q2: Should you go onto a trail when the weather is stormy or
+                            rainy?</strong></p>
+                    <div class="quiz-options">
+                        <label class="quiz-option">
+                            <input type="radio" name="q2" value="yes" required>
+                            <span>Yes</span>
+                        </label>
+                        <label class="quiz-option">
+                            <input type="radio" name="q2" value="no">
+                            <span>No</span>
+                        </label>
+                    </div>
+                </div>
+
+                <!-- Question 3 -->
+                <div class="quiz-question">
+                    <p class="question-text"><strong>Q3: Should you bring at least 500ml of water on every
+                            trail?</strong></p>
+                    <div class="quiz-options">
+                        <label class="quiz-option">
+                            <input type="radio" name="q3" value="yes" required>
+                            <span>Yes</span>
+                        </label>
+                        <label class="quiz-option">
+                            <input type="radio" name="q3" value="no">
+                            <span>No</span>
+                        </label>
+                    </div>
+                </div>
+
+                <!-- Question 4 -->
+                <div class="quiz-question">
+                    <p class="question-text"><strong>Q4: Should you give food to the wildlife while on the
+                            trails?</strong></p>
+                    <div class="quiz-options">
+                        <label class="quiz-option">
+                            <input type="radio" name="q4" value="yes" required>
+                            <span>Yes</span>
+                        </label>
+                        <label class="quiz-option">
+                            <input type="radio" name="q4" value="no">
+                            <span>No</span>
+                        </label>
+                    </div>
+                </div>
+
+                <!-- Question 5 -->
+                <div class="quiz-question">
+                    <p class="question-text"><strong>Q5: Should you go to a trail wearing sandals instead of covered
+                            shoes?</strong></p>
+                    <div class="quiz-options">
+                        <label class="quiz-option">
+                            <input type="radio" name="q5" value="yes" required>
+                            <span>Yes</span>
+                        </label>
+                        <label class="quiz-option">
+                            <input type="radio" name="q5" value="no">
+                            <span>No</span>
+                        </label>
+                    </div>
+                </div>
+
+                <!-- Question 6 -->
+                <div class="quiz-question">
+                    <p class="question-text"><strong>Q6: Should you follow a map while wandering a nature
+                            trail?</strong></p>
+                    <div class="quiz-options">
+                        <label class="quiz-option">
+                            <input type="radio" name="q6" value="yes" required>
+                            <span>Yes</span>
+                        </label>
+                        <label class="quiz-option">
+                            <input type="radio" name="q6" value="no">
+                            <span>No</span>
+                        </label>
+                    </div>
+                </div>
+
+                <button type="submit" class="btn btn-submit" id="submitQuiz">Submit Quiz</button>
+            </form>
+
+            <!-- Quiz Results -->
+            <div id="quizResults" class="quiz-results" style="display: none;">
+                <h3 id="scoreDisplay">You got 0/6 correct!</h3>
+                <div id="resultsList" class="results-list"></div>
+                <button type="button" class="btn btn-reset" id="resetQuiz">Try Again</button>
+            </div>
+        </section>
+    </main>
+
+    <footer>
+        <p>Made by Team Green Gems &copy; 2024 | <a href="credits.html">Contact us</a></p>
+    </footer>
+
+    <a href="#" id="back-to-top" aria-label="Back to top">↑ Top</a>
+    <script src="scripts/main.js"></script>
+</body>
+
+</html>

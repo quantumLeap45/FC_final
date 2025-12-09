@@ -1,0 +1,103 @@
+<!DOCTYPE html>
+<html lang="en">
+
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Home | Green Gems Hybrid</title>
+    <link rel="stylesheet" href="styles/main.css">
+</head>
+
+<body style="background-image: url('https://withnorwegianeyes.com/wp-content/uploads/2019/04/Jungelvandring-Singapore-2-av-12.jpg');
+           background-size: cover;
+           background-repeat: no-repeat;
+           background-attachment: fixed;">
+    <a href="#main-content" class="skip-link">Skip to content</a>
+
+    <header>
+        <h1><a href="index.html">🌿 Green Gems</a></h1>
+        <nav>
+            <ul>
+                <li><a href="index.html">Home</a></li>
+                <li><a href="finder.html">Finder</a></li>
+                <li><a href="directions.html">Directions</a></li>
+                <li><a href="scenic.html">Scenic</a></li>
+                <li><a href="safety.html">Safety</a></li>
+                <li><a href="credits.html">Credits</a></li>
+            </ul>
+        </nav>
+    </header>
+
+    <main id="main-content">
+        <!-- V2 Hero Style -->
+        <section class="hero">
+            <h2>Discover Singapore's Natural Treasures</h2>
+            <p>Explore six incredible nature reserves and parks filled with biodiversity, trails, and unforgettable
+                experiences.</p>
+        </section>
+
+        <!-- V2 Content in V1 Structure -->
+        <section class="section">
+            <h2>Our Purpose</h2>
+            <p>Help Singapore locals quickly discover nature parks and trails, understand difficulty and amenities, and
+                plan simple, enjoyable outings.</p>
+        </section>
+
+        <section class="section">
+            <h2>What You Can Do Here</h2>
+            <p>Explore our curated list of 6 amazing parks. Use the <strong>Finder</strong> to choose a park based on
+                difficulty and amenities. Check <strong>Directions</strong> for easy travel tips, and preview the views
+                in <strong>Scenic</strong>. Don't forget to read our <strong>Safety</strong> tips before you go!</p>
+            <a href="finder.html" class="btn">Find a Park</a>
+        </section>
+
+        <!-- Rating Form Section -->
+        <section class="section rating-section">
+            <h2>Rate Our Website</h2>
+            <p>How would you rate your experience on this website?</p>
+
+            <form id="ratingForm" class="rating-form">
+                <div class="rating-container">
+                    <div class="rating-circles">
+                        <button type="button" class="rating-circle" data-rating="1" aria-label="Rate 1 star">
+                            <span class="rating-number">1</span>
+                        </button>
+                        <button type="button" class="rating-circle" data-rating="2" aria-label="Rate 2 stars">
+                            <span class="rating-number">2</span>
+                        </button>
+                        <button type="button" class="rating-circle" data-rating="3" aria-label="Rate 3 stars">
+                            <span class="rating-number">3</span>
+                        </button>
+                        <button type="button" class="rating-circle" data-rating="4" aria-label="Rate 4 stars">
+                            <span class="rating-number">4</span>
+                        </button>
+                        <button type="button" class="rating-circle" data-rating="5" aria-label="Rate 5 stars">
+                            <span class="rating-number">5</span>
+                        </button>
+                    </div>
+                    <input type="hidden" id="ratingValue" name="rating" value="">
+                    <p id="ratingLabel" class="rating-label">Please select a rating</p>
+                </div>
+
+                <button type="submit" class="btn btn-submit" id="submitBtn">Submit Rating</button>
+            </form>
+        </section>
+    </main>
+
+    <footer>
+        <p>Made by Team Green Gems &copy; 2024 | <a href="credits.html">Contact us</a></p>
+    </footer>
+
+    <!-- Success Popup -->
+    <div id="successPopup" class="success-popup" aria-live="polite" aria-label="Rating submitted successfully">
+        <div class="popup-content">
+            <button type="button" class="popup-close" id="popupClose" aria-label="Close notification">×</button>
+            <p>Thanks for rating!</p>
+        </div>
+    </div>
+
+    <a href="#" id="back-to-top" aria-label="Back to top">↑ Top</a>
+    <script src="scripts/main.js"></script>
+</body>
+
+</html>

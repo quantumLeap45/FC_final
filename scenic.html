@@ -1,0 +1,222 @@
+<!DOCTYPE html>
+<html lang="en">
+
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Scenic Preferences | Green Gems</title>
+    <link rel="stylesheet" href="styles/main.css">
+</head>
+
+<body>
+    <a href="#main-content" class="skip-link">Skip to content</a>
+
+    <header>
+        <h1><a href="index.html">🌿 Green Gems</a></h1>
+        <nav>
+            <ul>
+                <li><a href="index.html">Home</a></li>
+                <li><a href="finder.html">Finder</a></li>
+                <li><a href="directions.html">Directions</a></li>
+                <li><a href="scenic.html" class="active">Scenic</a></li>
+                <li><a href="safety.html">Safety</a></li>
+                <li><a href="credits.html">Credits</a></li>
+            </ul>
+        </nav>
+    </header>
+
+    <main id="main-content">
+        <h1>Scenic Highlights</h1>
+        <p>Preview the beautiful sights waiting for you.</p>
+
+        <div class="park-grid">
+            <!-- MacRitchie Reservoir -->
+            <section class="section">
+                <h2>MacRitchie Reservoir</h2>
+                <p><strong>Highlights:</strong> TreeTop Walk (suspension bridge), Jelutong Tower.</p>
+                <img src="https://upload.wikimedia.org/wikipedia/commons/1/12/MacRitchie_Reservoir_Suspension_Bridge.jpg"
+                    alt="Suspension bridge over a lush green forest canopy at MacRitchie"
+                    style="width: 100%; border-radius: 8px; margin: 1rem 0;">
+                <a href="https://www.youtube.com/watch?v=fvQnAGn1rwQ" target="_blank"
+                    aria-label="Watch scenic video of MacRitchie Reservoir" class="btn">Watch Scenic Video</a>
+            </section>
+
+            <!-- Bukit Timah Nature Reserve -->
+            <section class="section">
+                <h2>Bukit Timah Nature Reserve</h2>
+                <p><strong>Highlights:</strong> Summit view, Hindhede Quarry.</p>
+                <img src="https://upload.wikimedia.org/wikipedia/commons/7/72/Bukit_Timah_Nature_Reserve_-_Bukit_Timah_Summit_09-08-2025%2811%29.jpg"
+                    alt="View of the summit of Bukit Timah Hill"
+                    style="width: 100%; border-radius: 8px; margin: 1rem 0;">
+                <a href="https://www.youtube.com/watch?v=GkX5k2RtBAM" target="_blank"
+                    aria-label="Watch scenic video of Bukit Timah Nature Reserve" class="btn">Watch Scenic Video</a>
+            </section>
+
+            <!-- Rail Corridor (Central) -->
+            <section class="section">
+                <h2>Rail Corridor (Central)</h2>
+                <p><strong>Highlights:</strong> Upper Bukit Timah Truss Bridge, Old Bukit Timah Railway Station.</p>
+                <img src="https://upload.wikimedia.org/wikipedia/commons/1/19/Rail_Corridor%2C_Singapore_in_2024-09-27_3.jpg"
+                    alt="Scenic pathway along Rail Corridor with green vegetation and clear skies"
+                    style="width: 100%; border-radius: 8px; margin: 1rem 0;">
+                <a href="https://www.youtube.com/watch?v=LOqcc7FbCik" target="_blank"
+                    aria-label="Watch scenic video of Rail Corridor Central" class="btn">Watch Scenic Video</a>
+            </section>
+
+            <!-- Coney Island -->
+            <section class="section">
+                <h2>Coney Island</h2>
+                <p><strong>Highlights:</strong> Casuarina woodlands, coastal beaches.</p>
+                <img src="https://upload.wikimedia.org/wikipedia/commons/b/bd/Coney_Island_07-08-2025%282%29.jpg"
+                    alt="Coastal island landscape with sandy beaches and tree-lined shores at Coney Island"
+                    style="width: 100%; border-radius: 8px; margin: 1rem 0;">
+                <a href="https://www.youtube.com/watch?v=BxB4FdpZ7KQ" target="_blank"
+                    aria-label="Watch scenic video of Coney Island" class="btn">Watch Scenic Video</a>
+            </section>
+
+            <!-- Sungei Buloh Wetland Reserve -->
+            <section class="section">
+                <h2>Sungei Buloh Wetland Reserve</h2>
+                <p><strong>Highlights:</strong> Eagle Point, Kingfisher Pods, Mangrove Boardwalk.</p>
+                <img src="https://upload.wikimedia.org/wikipedia/commons/7/70/Sungei_Buloh_Wetland_Reserve.jpg"
+                    alt="Wooden boardwalk winding through lush mangrove forest ecosystem"
+                    style="width: 100%; border-radius: 8px; margin: 1rem 0;">
+                <a href="https://www.youtube.com/watch?v=en73tnbrgio" target="_blank"
+                    aria-label="Watch scenic video of Sungei Buloh Wetland Reserve" class="btn">Watch Scenic Video</a>
+            </section>
+
+            <!-- Labrador Nature Reserve -->
+            <section class="section">
+                <h2>Labrador Nature Reserve</h2>
+                <p><strong>Highlights:</strong> Rocky sea-cliff, Dragon's Tooth Gate, Berlayer Creek.</p>
+                <img src="https://upload.wikimedia.org/wikipedia/commons/6/65/Labrador_Nature_Reserve_12-11-2023%2887%29.jpg"
+                    alt="Rocky coastal cliffs at Labrador Nature Reserve overlooking the sea and horizon"
+                    style="width: 100%; border-radius: 8px; margin: 1rem 0;">
+                <a href="https://www.youtube.com/watch?v=rLQ6xlYUIDg" target="_blank"
+                    aria-label="Watch scenic video of Labrador Nature Reserve" class="btn">Watch Scenic Video</a>
+            </section>
+        </div>
+
+        <!-- Scenic Preference Form Section -->
+        <section class="section" style="margin-top: 3rem; border-top: 5px solid var(--color-accent-green);">
+            <h2>Find Your Perfect Scenic Spot</h2>
+            <p>Answer a few questions to discover the park that matches your vibe.</p>
+
+            <form id="scenicForm" style="margin-top: 2rem;">
+                <!-- Question 1 -->
+                <div class="question-group">
+                    <h3>1. What type of scenery appeals to you most?</h3>
+                    <div class="options">
+                        <label class="option">
+                            <input type="radio" name="q1" value="A" required>
+                            <span class="option-text">Coastal & Beachside views</span>
+                        </label>
+                        <label class="option">
+                            <input type="radio" name="q1" value="B">
+                            <span class="option-text">Hills & Mountain views</span>
+                        </label>
+                        <label class="option">
+                            <input type="radio" name="q1" value="C">
+                            <span class="option-text">Lakes & Waterbodies</span>
+                        </label>
+                        <label class="option">
+                            <input type="radio" name="q1" value="D">
+                            <span class="option-text">Dense Forest & Greenery</span>
+                        </label>
+                        <label class="option">
+                            <input type="radio" name="q1" value="E">
+                            <span class="option-text">Historic & Unique trails</span>
+                        </label>
+                    </div>
+                </div>
+
+                <!-- Question 2 -->
+                <div class="question-group">
+                    <h3>2. What's your ideal time to visit?</h3>
+                    <div class="options">
+                        <label class="option">
+                            <input type="radio" name="q2" value="A" required>
+                            <span class="option-text">Early morning (sunrise/dawn)</span>
+                        </label>
+                        <label class="option">
+                            <input type="radio" name="q2" value="B">
+                            <span class="option-text">Midday (bright sun, clear views)</span>
+                        </label>
+                        <label class="option">
+                            <input type="radio" name="q2" value="C">
+                            <span class="option-text">Evening (sunset/golden hour)</span>
+                        </label>
+                        <label class="option">
+                            <input type="radio" name="q2" value="D">
+                            <span class="option-text">Anytime - flexible</span>
+                        </label>
+                    </div>
+                </div>
+
+                <!-- Question 3 -->
+                <div class="question-group">
+                    <h3>3. What activity interests you most?</h3>
+                    <div class="options">
+                        <label class="option">
+                            <input type="radio" name="q3" value="A" required>
+                            <span class="option-text">Photography & sightseeing</span>
+                        </label>
+                        <label class="option">
+                            <input type="radio" name="q3" value="B">
+                            <span class="option-text">Relaxation & peaceful walks</span>
+                        </label>
+                        <label class="option">
+                            <input type="radio" name="q3" value="C">
+                            <span class="option-text">Challenging hikes & exercise</span>
+                        </label>
+                        <label class="option">
+                            <input type="radio" name="q3" value="D">
+                            <span class="option-text">Wildlife spotting & nature observation</span>
+                        </label>
+                    </div>
+                </div>
+
+                <!-- Question 4 -->
+                <div class="question-group">
+                    <h3>4. How crowded do you prefer the space?</h3>
+                    <div class="options">
+                        <label class="option">
+                            <input type="radio" name="q4" value="A" required>
+                            <span class="option-text">Quiet & secluded</span>
+                        </label>
+                        <label class="option">
+                            <input type="radio" name="q4" value="B">
+                            <span class="option-text">Moderately visited</span>
+                        </label>
+                        <label class="option">
+                            <input type="radio" name="q4" value="C">
+                            <span class="option-text">Popular & lively</span>
+                        </label>
+                        <label class="option">
+                            <input type="radio" name="q4" value="D">
+                            <span class="option-text">No preference</span>
+                        </label>
+                    </div>
+                </div>
+
+                <button type="submit" class="btn">Find My Park</button>
+            </form>
+        </section>
+
+        <!-- Results Section (Hidden by default) -->
+        <section id="resultsSection" class="section hidden">
+            <h2>Recommended for You</h2>
+            <div id="resultsContainer"></div>
+            <button id="resetBtn" class="btn btn-secondary">Start Over</button>
+        </section>
+    </main>
+
+    <footer>
+        <p>Made by Team Green Gems &copy; 2024 | <a href="credits.html">Contact us</a></p>
+    </footer>
+
+    <a href="#" id="back-to-top" aria-label="Back to top">↑ Top</a>
+    <script src="scripts/main.js"></script>
+</body>
+
+</html>
